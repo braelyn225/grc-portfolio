@@ -1,0 +1,5 @@
+Finding,Control,Owner,Root cause,Corrective action,Due,Status,Retest procedure or result
+F01,C01,Vendor lead,Renewal reminder disabled,Suspend new transfers to supplier 02 and complete review. Enable renewal alerts.,2026-12-18,Open,Check signed reviews for all three suppliers and verify the next alert.
+F05,C05,IAM lead,Manual queue missed a departure,Revoke remaining sessions and automate HR triggers. Reconcile departures daily.,2026-12-15,Open,Match next five HR exits to IAM timestamps. All must meet four hours.
+F08,C08,SOC lead,Collector capacity exhausted,Increase buffer and alert on missing events.,2026-12-05,Closed,"Dec 6-12 daily maxima across four sources were 6, 4, 8, 7, 5, 9 and 6 minutes. Passed Dec 12."
+F12,C12,Platform lead,Serial archive retrieval,Reserve recovery capacity and run parallel retrieval trials.,2026-12-22,Open,Repeat two full drills across all datasets. Require both time and integrity checks.

@@ -1,0 +1,46 @@
+Record,Control,Source record,Observed,Limit,Exception (1 = yes),Period
+E01-01,C01,Supplier register 01,152,365,0,30 Nov 2026
+E01-02,C01,Supplier register 02,388,365,1,30 Nov 2026
+E01-03,C01,Supplier register 03,71,365,0,30 Nov 2026
+E02-01,C02,Policy ledger 01,82,365,0,30 Nov 2026
+E02-02,C02,Policy ledger 02,105,365,0,30 Nov 2026
+E02-03,C02,Policy ledger 03,180,365,0,30 Nov 2026
+E03-01,C03,Cloud inventory 01,0,0,0,30 Nov 2026
+E03-02,C03,Cloud inventory 02,0,0,0,30 Nov 2026
+E03-03,C03,Cloud inventory 03,0,0,0,30 Nov 2026
+E03-04,C03,Cloud inventory 04,0,0,0,30 Nov 2026
+E04-01,C04,Review log 01,45,90,0,30 Nov 2026
+E04-02,C04,Review log 02,52,90,0,30 Nov 2026
+E04-03,C04,Review log 03,80,90,0,30 Nov 2026
+E05-01,C05,HR and IAM join 01,1,4,0,Sep-Nov 2026
+E05-02,C05,HR and IAM join 02,2,4,0,Sep-Nov 2026
+E05-03,C05,HR and IAM join 03,19,4,1,Sep-Nov 2026
+E05-04,C05,HR and IAM join 04,1,4,0,Sep-Nov 2026
+E05-05,C05,HR and IAM join 05,3,4,0,Sep-Nov 2026
+E06-01,C06,Identity export 01,0,0,0,30 Nov 2026
+E06-02,C06,Identity export 02,0,0,0,30 Nov 2026
+E06-03,C06,Identity export 03,0,0,0,30 Nov 2026
+E06-04,C06,Identity export 04,0,0,0,30 Nov 2026
+E06-05,C06,Identity export 05,0,0,0,30 Nov 2026
+E07-01,C07,Release ledger 01,0,0,0,Sep-Nov 2026
+E07-02,C07,Release ledger 02,0,0,0,Sep-Nov 2026
+E07-03,C07,Release ledger 03,0,0,0,Sep-Nov 2026
+E07-04,C07,Release ledger 04,0,0,0,Sep-Nov 2026
+E08-01,C08,Collector summary 01,5,15,0,30 Nov 2026
+E08-02,C08,Collector summary 02,3,15,0,30 Nov 2026
+E08-03,C08,Collector summary 03,28,15,1,30 Nov 2026
+E08-04,C08,Collector summary 04,2,15,0,30 Nov 2026
+E09-01,C09,Alert queue 01,8,30,0,Sep-Nov 2026
+E09-02,C09,Alert queue 02,22,30,0,Sep-Nov 2026
+E09-03,C09,Alert queue 03,17,30,0,Sep-Nov 2026
+E09-04,C09,Alert queue 04,12,30,0,Sep-Nov 2026
+E10-01,C10,Exercise log 01,8,15,0,Sep-Nov 2026
+E10-02,C10,Exercise log 02,11,15,0,Sep-Nov 2026
+E11-01,C11,Debrief log 01,5,10,0,Sep-Nov 2026
+E11-02,C11,Debrief log 02,7,10,0,Sep-Nov 2026
+E12-01,C12,Restore log 01,168,240,0,Sep-Nov 2026
+E12-02,C12,Restore log 02,315,240,1,Sep-Nov 2026
+E12-03,C12,Restore log 03,185,240,0,Sep-Nov 2026
+E13-01,C13,Integrity report 01,0,0,0,Sep-Nov 2026
+E13-02,C13,Integrity report 02,0,0,0,Sep-Nov 2026
+E13-03,C13,Integrity report 03,0,0,0,Sep-Nov 2026

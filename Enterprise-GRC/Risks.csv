@@ -1,0 +1,14 @@
+ID,Scenario,Owner,Initial L,Initial I,Initial,Current L,Current I,Current,Priority,Control
+R01,Unreviewed processors expose customer files,Vendor lead,4,5,20,4,5,20,Critical,C01
+R02,Outdated policies leave responsibilities unclear,CISO,3,4,12,2,3,6,Moderate,C02
+R03,Unowned cloud assets miss maintenance,IT lead,4,4,16,2,4,8,Moderate,C03
+R04,Stale assessments delay risk decisions,Risk lead,3,4,12,2,3,6,Moderate,C04
+R05,Former staff retain access to tenant files,IAM lead,5,5,25,4,5,20,Critical,C05
+R06,Privileged account takeover exposes tenant data,IT lead,5,5,25,2,5,10,Moderate,C06
+R07,Unauthorized releases corrupt records,Engineering lead,4,4,16,2,4,8,Moderate,C07
+R08,Missing activity logs delay investigations,SOC lead,4,4,16,3,4,12,High,C08
+R09,Late triage prolongs service disruption,SOC lead,4,4,16,2,4,8,Moderate,C09
+R10,Delayed escalation slows containment,Incident lead,4,5,20,2,5,10,Moderate,C10
+R11,Recurring incidents repeat earlier errors,Incident lead,3,4,12,2,3,6,Moderate,C11
+R12,Delayed recovery interrupts customer operations,Platform lead,4,5,20,3,5,15,High,C12
+R13,Corrupt backups cause permanent data loss,Data lead,4,5,20,1,5,5,Low,C13

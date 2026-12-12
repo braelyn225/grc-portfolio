@@ -1,0 +1,14 @@
+Control,CSF function,Internal requirement,Source,Metric,Limit,Tested,Exceptions,Baseline,Finding
+C01,Govern,Annual review of every critical supplier within 365 days,Supplier register,Age in days,365,3,1,Fail,F01
+C02,Govern,Approve each core policy within 365 days,Policy ledger,Age in days,365,3,0,Pass,
+C03,Identify,Assign an owner to every production service,Cloud inventory,Missing owner flag,0,4,0,Pass,
+C04,Identify,Refresh each business risk assessment within 90 days,Review log,Age in days,90,3,0,Pass,
+C05,Protect,Disable accounts within 4 hours of departure,HR and IAM join,Hours to disable,4,5,1,Fail,F05
+C06,Protect,Require MFA on every administrator account,Identity export,MFA absent flag,0,5,0,Pass,
+C07,Protect,Obtain independent approval before deployment,Release ledger,Approval absent flag,0,4,0,Pass,
+C08,Detect,Keep daily ingestion gaps at or below 15 minutes per source,Collector summary,Max gap in minutes,15,4,1,Fail,F08
+C09,Detect,Acknowledge priority alerts within 30 minutes,Alert queue,Minutes to triage,30,4,0,Pass,
+C10,Respond,Page incident commander within 15 minutes of declaration,Exercise log,Minutes to page,15,2,0,Pass,
+C11,Respond,Complete exercise reviews within 10 days,Debrief log,Days to review,10,2,0,Pass,
+C12,Recover,Restore each tested dataset within 240 minutes,Restore log,Minutes to restore,240,3,1,Fail,F12
+C13,Recover,Reconcile all restored records before release,Integrity report,Unmatched rows,0,3,0,Pass,
