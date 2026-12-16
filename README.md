@@ -50,6 +50,22 @@ Professional background, skills matrix, and resume links. Start here to learn ab
 
 ---
 
+## Excel project summaries
+
+### Business continuity plan
+
+I assessed 10 business functions to estimate the revenue impact of downtime. For each function, I documented recovery time and recovery point objectives, then outlined recovery strategies and a five-level escalation plan for crisis communications.
+
+### Access control and role-based access matrix
+
+I mapped permissions for 10 roles across 10 systems. The workbook pairs provisioning and deprovisioning procedures with a separation-of-duties matrix that identifies conflicting permissions and documents compensating controls.
+
+### Policy and procedure documentation
+
+I built a register for 12 policies with version history, approval workflows, and a calculated review schedule. The register maps policies to NIST and ISO guidance so reviewers can trace each policy to its supporting framework.
+
+---
+
 ## 🚀 How to Explore
 
 **New to GRC?** Start with:
