@@ -1,5 +1,11 @@
 # Access Control Policy & RBAC Matrix
 
+## View the Excel workbook
+
+[Open workbook in Excel Online (view only)](https://1drv.ms/x/c/fabb139353978b0e/IQA8qiBi2pguQb3PmL_DGGlmAapZ4LSeEC2n08gL9SoQbFk)
+
+Worksheets: Access Control Policy, RBAC Matrix, Provisioning Workflow, and Separation of Duties.
+
 ## Objective
 
 Demonstrate how role-based access controls can be documented to support least privilege and access governance.
@@ -20,7 +26,7 @@ Role-based access control, least privilege, access review, identity lifecycle, s
 - [Security policy](../../policies/security-policy.md)
 - [Audit evidence index](../../audit-evidence-index.md)
 
-The linked artifacts provide supporting examples. The standalone Excel project workbook has not yet been added to this repository.
+The linked GitHub artifacts provide supporting examples. The standalone Excel project workbook is hosted in OneDrive and accessible through the view-only link above.
 
 ## Portfolio context
 

@@ -1,5 +1,11 @@
 # SOC 2 Type II Audit Readiness Package
 
+## View the Excel workbook
+
+[Open workbook in Excel Online (view only)](https://1drv.ms/x/c/fabb139353978b0e/IQBqn-_jZTfESqAJZJkgP_XXAait30W4eo-Ux33aZxux1q0)
+
+Worksheets: Evidence Request List, Status Dashboard, Sample Evidence, and Readiness Checklist.
+
 ## Objective
 
 Demonstrate an evidence-driven process for organizing audit preparation, identifying readiness gaps, and tracking remediation.
@@ -22,7 +28,7 @@ Trust Services Criteria mapping, evidence collection, control assessment, readin
 - [Enterprise evidence tracker (CSV)](../../Enterprise-GRC/Evidence.csv)
 - [Enterprise audit readiness example (PDF)](../../Enterprise-GRC/Audit-Readiness.pdf)
 
-The linked artifacts provide supporting examples. The standalone Excel project workbook has not yet been added to this repository.
+The linked GitHub artifacts provide supporting examples. The standalone Excel project workbook is hosted in OneDrive and accessible through the view-only link above.
 
 ## Portfolio context
 
