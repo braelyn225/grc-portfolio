@@ -24,7 +24,7 @@ ISO/IEC 27001 control mapping, gap assessment, status tracking, Excel reporting,
 
 - [ISO 27001 toolkit](../../iso27001-toolkit/README.md)
 - [Sample controls mapping](../../iso27001-toolkit/controls-mapping.md)
-- [Sample Statement of Applicability](../../Risk-Register/Third-Party-Risk/Compliance-Readiness/SOC2-Readiness/Compliance-Readiness/SOC2-Readiness/Compliance-Readiness/SOC2-Readiness/Compliance-Readiness/ISO27001-Toolkit/Compliance-Readiness/ISO27001-Toolkit/Statement-of-Applicability-Sample.md)
+- [Sample Statement of Applicability](../../reference-library/iso27001/statement-of-applicability-sample.md)
 
 The linked GitHub artifacts provide supporting examples. The standalone Excel project workbook is hosted in OneDrive and accessible through the view-only link above.
 

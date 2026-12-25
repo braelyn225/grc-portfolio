@@ -1,0 +1,187 @@
+{
+  "hosts": 3,
+  "checks": 21,
+  "counts": {
+    "PASS": 12,
+    "FAIL": 6,
+    "UNKNOWN": 3
+  },
+  "pass_rate_known_pct": 66.7,
+  "evidence_coverage_pct": 85.7,
+  "findings": [
+    {
+      "host": "LAB-WKS-01",
+      "check": "Firewall enabled",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed": true,
+      "remediation": "Enable and verify the host firewall."
+    },
+    {
+      "host": "LAB-WKS-01",
+      "check": "Disk encryption enabled",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed": true,
+      "remediation": "Enroll the host in approved full-disk encryption."
+    },
+    {
+      "host": "LAB-WKS-01",
+      "check": "Administrative MFA",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed": true,
+      "remediation": "Require phishing-resistant MFA for privileged access."
+    },
+    {
+      "host": "LAB-WKS-01",
+      "check": "Endpoint protection active",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed": true,
+      "remediation": "Install or restore approved endpoint detection and response."
+    },
+    {
+      "host": "LAB-WKS-01",
+      "check": "Audit logging enabled",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed": true,
+      "remediation": "Enable security logging and verify collection."
+    },
+    {
+      "host": "LAB-WKS-01",
+      "check": "Patch recency",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed_days": 12,
+      "maximum_days": 30,
+      "remediation": "Review and remediate overdue security updates."
+    },
+    {
+      "host": "LAB-WKS-01",
+      "check": "Backup recency",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_days": 2,
+      "maximum_days": 7,
+      "remediation": "Complete and verify a recent backup."
+    },
+    {
+      "host": "LAB-SRV-02",
+      "check": "Firewall enabled",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed": true,
+      "remediation": "Enable and verify the host firewall."
+    },
+    {
+      "host": "LAB-SRV-02",
+      "check": "Disk encryption enabled",
+      "status": "FAIL",
+      "severity": "HIGH",
+      "observed": false,
+      "remediation": "Enroll the host in approved full-disk encryption."
+    },
+    {
+      "host": "LAB-SRV-02",
+      "check": "Administrative MFA",
+      "status": "FAIL",
+      "severity": "HIGH",
+      "observed": false,
+      "remediation": "Require phishing-resistant MFA for privileged access."
+    },
+    {
+      "host": "LAB-SRV-02",
+      "check": "Endpoint protection active",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed": true,
+      "remediation": "Install or restore approved endpoint detection and response."
+    },
+    {
+      "host": "LAB-SRV-02",
+      "check": "Audit logging enabled",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed": true,
+      "remediation": "Enable security logging and verify collection."
+    },
+    {
+      "host": "LAB-SRV-02",
+      "check": "Patch recency",
+      "status": "FAIL",
+      "severity": "HIGH",
+      "observed_days": 49,
+      "maximum_days": 30,
+      "remediation": "Review and remediate overdue security updates."
+    },
+    {
+      "host": "LAB-SRV-02",
+      "check": "Backup recency",
+      "status": "PASS",
+      "severity": "MEDIUM",
+      "observed_days": 3,
+      "maximum_days": 7,
+      "remediation": "Complete and verify a recent backup."
+    },
+    {
+      "host": "LAB-WKS-03",
+      "check": "Firewall enabled",
+      "status": "FAIL",
+      "severity": "HIGH",
+      "observed": false,
+      "remediation": "Enable and verify the host firewall."
+    },
+    {
+      "host": "LAB-WKS-03",
+      "check": "Disk encryption enabled",
+      "status": "UNKNOWN",
+      "severity": "HIGH",
+      "observed": null,
+      "remediation": "Enroll the host in approved full-disk encryption."
+    },
+    {
+      "host": "LAB-WKS-03",
+      "check": "Administrative MFA",
+      "status": "PASS",
+      "severity": "HIGH",
+      "observed": true,
+      "remediation": "Require phishing-resistant MFA for privileged access."
+    },
+    {
+      "host": "LAB-WKS-03",
+      "check": "Endpoint protection active",
+      "status": "UNKNOWN",
+      "severity": "HIGH",
+      "observed": null,
+      "remediation": "Install or restore approved endpoint detection and response."
+    },
+    {
+      "host": "LAB-WKS-03",
+      "check": "Audit logging enabled",
+      "status": "FAIL",
+      "severity": "MEDIUM",
+      "observed": false,
+      "remediation": "Enable security logging and verify collection."
+    },
+    {
+      "host": "LAB-WKS-03",
+      "check": "Patch recency",
+      "status": "UNKNOWN",
+      "severity": "HIGH",
+      "observed_days": null,
+      "maximum_days": 30,
+      "remediation": "Review and remediate overdue security updates."
+    },
+    {
+      "host": "LAB-WKS-03",
+      "check": "Backup recency",
+      "status": "FAIL",
+      "severity": "MEDIUM",
+      "observed_days": 11,
+      "maximum_days": 7,
+      "remediation": "Complete and verify a recent backup."
+    }
+  ]
+}

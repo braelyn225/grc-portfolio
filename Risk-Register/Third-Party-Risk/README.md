@@ -20,7 +20,7 @@ Vendors are assessed using:
 - Contractual security requirements
 
 ## Artifacts Included
-- **Vendor-Risk-Questionnaire.md:** Sample security questionnaire
-- **Vendor-Risk-Scoring-Model.md:** Vendor risk scoring methodology
+- [Vendor Risk Management workbook](../../featured-projects/vendor-risk-management/): vendor inventory, risk questionnaire, and assessment tracker.
+- [Vendor risk scoring model](Vendor-Risk-Scoring-Model.md): sample risk scoring methodology.
 
 This process aligns with expectations in SOC 2, ISO 27001, and NIST CSF.

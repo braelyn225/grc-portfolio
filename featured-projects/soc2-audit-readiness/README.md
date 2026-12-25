@@ -24,7 +24,7 @@ Trust Services Criteria mapping, evidence collection, control assessment, readin
 
 - [SOC 2 readiness checklist](../../soc2-readiness.md)
 - [Audit evidence index](../../audit-evidence-index.md)
-- [Sample gap assessment](../../Risk-Register/Third-Party-Risk/Compliance-Readiness/SOC2-Readiness/Compliance-Readiness/SOC2-Readiness/Compliance-Readiness/SOC2-Readiness/Gap-Assessment-Worksheet.md)
+- [Sample gap assessment](../../reference-library/soc2/gap-assessment-worksheet.md)
 - [Enterprise evidence tracker (CSV)](../../Enterprise-GRC/Evidence.csv)
 - [Enterprise audit readiness example (PDF)](../../Enterprise-GRC/Audit-Readiness.pdf)
 

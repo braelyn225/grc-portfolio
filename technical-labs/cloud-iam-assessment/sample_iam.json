@@ -1,0 +1,10 @@
+{
+  "as_of":"2026-01-15",
+  "dataset":"Synthetic practice snapshot; no real AWS accounts or credentials",
+  "root":{"mfa_enabled":true},
+  "users":[
+    {"name":"LAB-Analyst","console_password_enabled":true,"mfa_enabled":true,"keys":[],"policies":[{"name":"ReadSample","Statement":[{"Effect":"Allow","Action":["s3:GetObject"],"Resource":["arn:aws:s3:::example-lab/*"]}]}]},
+    {"name":"LAB-Admin","console_password_enabled":true,"mfa_enabled":false,"keys":[{"id":"sample-key-1","active":true,"created":"2025-07-01"}],"policies":[{"name":"BroadAdminExample","Statement":[{"Effect":"Allow","Action":"*","Resource":"*"}]}]},
+    {"name":"LAB-Service","console_password_enabled":false,"mfa_enabled":null,"keys":[{"id":"sample-key-2","active":true,"created":"2026-01-01"},{"id":"sample-key-3","active":false,"created":"2024-01-01"}],"policies":[{"name":"ScopedService","Statement":[{"Effect":"Allow","Action":["logs:PutLogEvents"],"Resource":["arn:aws:logs:us-east-1:000000000000:log-group:example-lab:*"]}]}]}
+  ]
+}

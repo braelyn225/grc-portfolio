@@ -1,0 +1,85 @@
+{
+  "assessment_date": "2026-01-15",
+  "users": 3,
+  "counts": {
+    "PASS": 3,
+    "FINDING": 2,
+    "REVIEW": 1,
+    "UNKNOWN": 0,
+    "NOT_APPLICABLE": 2,
+    "NO_PATTERN": 2
+  },
+  "limitations": "Offline screening only; does not evaluate effective permissions, SCPs, boundaries, groups, roles, resources or all IAM conditions.",
+  "results": [
+    {
+      "principal": "ROOT",
+      "check": "Root MFA",
+      "status": "PASS",
+      "severity": "CRITICAL",
+      "detail": "Verify MFA is enabled for the root user."
+    },
+    {
+      "principal": "LAB-Analyst",
+      "check": "Console MFA",
+      "status": "PASS",
+      "severity": "HIGH",
+      "detail": "Require MFA for principals with console passwords."
+    },
+    {
+      "principal": "LAB-Analyst",
+      "check": "Policy: ReadSample",
+      "status": "NO_PATTERN",
+      "severity": "INFO",
+      "detail": "No selected wildcard pattern; this does not establish least privilege."
+    },
+    {
+      "principal": "LAB-Admin",
+      "check": "Console MFA",
+      "status": "FINDING",
+      "severity": "HIGH",
+      "detail": "Require MFA for principals with console passwords."
+    },
+    {
+      "principal": "LAB-Admin",
+      "check": "Key age: sample-key-1",
+      "status": "FINDING",
+      "severity": "HIGH",
+      "detail": "Active key age: 198 days; educational threshold 90. Prefer short-lived roles."
+    },
+    {
+      "principal": "LAB-Admin",
+      "check": "Policy: BroadAdminExample",
+      "status": "REVIEW",
+      "severity": "HIGH",
+      "detail": "Candidate broad Allow with wildcard actions/resources. Review conditions, explicit denies and effective permissions."
+    },
+    {
+      "principal": "LAB-Service",
+      "check": "Console MFA",
+      "status": "NOT_APPLICABLE",
+      "severity": "HIGH",
+      "detail": "Require MFA for principals with console passwords."
+    },
+    {
+      "principal": "LAB-Service",
+      "check": "Key age: sample-key-2",
+      "status": "PASS",
+      "severity": "HIGH",
+      "detail": "Active key age: 14 days; educational threshold 90. Prefer short-lived roles."
+    },
+    {
+      "principal": "LAB-Service",
+      "check": "Key age: sample-key-3",
+      "status": "NOT_APPLICABLE",
+      "severity": "MEDIUM",
+      "detail": "Key marked inactive."
+    },
+    {
+      "principal": "LAB-Service",
+      "check": "Policy: ScopedService",
+      "status": "NO_PATTERN",
+      "severity": "INFO",
+      "detail": "No selected wildcard pattern; this does not establish least privilege."
+    }
+  ]
+}

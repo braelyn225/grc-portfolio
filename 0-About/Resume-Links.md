@@ -1,13 +1,10 @@
-# Resume & Professional Links
+# Professional Links
 
-- **GitHub GRC Portfolio:** https://github.com/braelyn225/grc-portfolio
-- **GitHub Profile:** https://github.com/braelyn225
-- **LinkedIn:** https://linkedin.com/in/https://www.linkedin.com/in/braelyn-jones-05b20b356?trk=contact-info
-)
+- [GitHub GRC Portfolio](https://github.com/braelyn225/grc-portfolio)
+- [GitHub Profile](https://github.com/braelyn225)
+- [LinkedIn](https://www.linkedin.com/in/braelyn-jones-05b20b356)
+- [Compliance Gap Analyzer](https://github.com/braelyn225/compliance-analyzer)
 
-## Target Roles
-- GRC Analyst (Entry-Level)
-- IT Risk Analyst
-- Compliance Analyst
-- Third-Party Risk Analyst
-- Cybersecurity Risk Analyst
+## Target roles
+
+GRC Analyst, IT Risk Analyst, Compliance Analyst, Third-Party Risk Analyst, Cybersecurity Analyst, and related internships.

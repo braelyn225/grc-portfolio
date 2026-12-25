@@ -22,7 +22,7 @@ Role-based access control, least privilege, access review, identity lifecycle, s
 
 ## Related artifacts available on GitHub
 
-- [Access control policy](../../Risk-Register/Third-Party-Risk/Compliance-Readiness/SOC2-Readiness/Compliance-Readiness/SOC2-Readiness/Compliance-Readiness/SOC2-Readiness/Compliance-Readiness/ISO27001-Toolkit/Compliance-Readiness/ISO27001-Toolkit/Compliance-Readiness/ISO27001-Toolkit/Compliance-Readiness/NIST-CSF-Mapping/Compliance-Readiness/NIST-CSF-Mapping/Policies-and-Procedures/Policies-and-Procedures/Policies-and-Procedures/Access-Control-Policy.md)
+- [Access control policy](../../reference-library/policy-templates/access-control-policy.md)
 - [Security policy](../../policies/security-policy.md)
 - [Audit evidence index](../../audit-evidence-index.md)
 

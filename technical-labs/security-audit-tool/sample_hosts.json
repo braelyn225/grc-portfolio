@@ -1,0 +1,8 @@
+{
+  "dataset": "Synthetic lab inventory; no real asset identifiers",
+  "hosts": [
+    {"host_id":"LAB-WKS-01","firewall_enabled":true,"disk_encrypted":true,"admin_mfa":true,"edr_active":true,"audit_logging":true,"patch_age_days":12,"backup_age_days":2},
+    {"host_id":"LAB-SRV-02","firewall_enabled":true,"disk_encrypted":false,"admin_mfa":false,"edr_active":true,"audit_logging":true,"patch_age_days":49,"backup_age_days":3},
+    {"host_id":"LAB-WKS-03","firewall_enabled":false,"disk_encrypted":null,"admin_mfa":true,"edr_active":null,"audit_logging":false,"patch_age_days":null,"backup_age_days":11}
+  ]
+}
