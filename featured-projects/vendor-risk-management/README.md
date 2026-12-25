@@ -1,5 +1,11 @@
 # Vendor Risk Management System
 
+## View the Excel workbook
+
+[Open workbook in Excel Online (view only)](https://1drv.ms/x/c/fabb139353978b0e/IQAMfIsteDPqRIok4BuMimt1AQC8UHOvLPz4jgGGAw-Qe5w)
+
+Worksheets: Vendor Inventory, Risk Questionnaire, and Assessment Tracker.
+
 ## Objective
 
 Demonstrate a risk-based approach to assessing third-party vendors, prioritizing due diligence, and monitoring supplier risk across the lifecycle.
@@ -20,7 +26,7 @@ Third-party risk management, vendor tiering, due diligence, scoring methodology,
 - [Third-party risk overview](../../Risk-Register/Third-Party-Risk/README.md)
 - [Vendor risk management policy](../../policies/vendor-risk.md)
 
-The linked artifacts provide supporting examples. The standalone Excel project workbook has not yet been added to this repository.
+The linked GitHub artifacts provide supporting examples. The standalone Excel project workbook is hosted in OneDrive and accessible through the view-only link above.
 
 ## Portfolio context
 

@@ -1,5 +1,11 @@
 # GRC Risk Register & Compliance Mapping
 
+## View the Excel workbook
+
+[Open workbook in Excel Online (view only)](https://1drv.ms/x/c/fabb139353978b0e/IQAbZiEtdk9HSpb_-5A9luZSAUdD1ZNa4vc-cNs9JZTRba8)
+
+Worksheets: Risk Register, ControlEffectiveness, Compliance Mapping, and Dashboard.
+
 ## Objective
 
 Demonstrate a structured approach to identifying, scoring, prioritizing, and treating information-security risks.
@@ -22,7 +28,7 @@ Risk identification, likelihood-impact scoring, risk treatment, Excel formulas, 
 - [NIST CSF mapping](../../nist-csf-mapping.md)
 - [Enterprise GRC workbook (related project)](../../Enterprise-GRC/GRC.xlsx)
 
-The linked artifacts provide supporting examples. The standalone Excel project workbook has not yet been added to this repository.
+The linked GitHub artifacts provide supporting examples. The standalone Excel project workbook is hosted in OneDrive and accessible through the view-only link above.
 
 ## Portfolio context
 
