@@ -14,6 +14,22 @@ This portfolio demonstrates practical GRC skills through real-world artifacts mo
 
 ---
 
+## Featured GRC Projects
+
+Start here for a focused selection of five self-directed GRC portfolio projects. The project pages describe the workbook scope and link to related sample artifacts currently available in this repository.
+
+| Project | Skills demonstrated |
+|---|---|
+| [GRC Risk Register & Compliance Mapping](featured-projects/grc-risk-register/) | Risk assessment, control mapping, Excel |
+| [SOC 2 Type II Audit Readiness Package](featured-projects/soc2-audit-readiness/) | Audit evidence, SOC 2 readiness |
+| [Access Control Policy & RBAC Matrix](featured-projects/rbac-access-control/) | Least privilege, role-based access, separation of duties |
+| [Vendor Risk Management System](featured-projects/vendor-risk-management/) | Vendor tiering, due diligence, third-party risk |
+| [ISO 27001 Compliance Checklist & Executive Dashboard](featured-projects/iso27001-compliance-dashboard/) | Annex A mapping, gap assessment, dashboards |
+
+[Browse the featured project collection](featured-projects/). These are educational portfolio projects, not attestations of production compliance or completed certification audits.
+
+---
+
 ## 📂 Repository Structure
 
 ### **[0-About/](0-About/)**
