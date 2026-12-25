@@ -27,6 +27,18 @@ Cybersecurity undergraduate at Southern New Hampshire University, graduating **N
 
 The two technical labs are AI-assisted educational starter exercises; run and extend them locally. No production system access or real audit findings are represented.
 
+## Relevant coursework
+
+The following completed degree coursework connects to the self-directed projects above; the projects are educational portfolio exercises, not submitted course assignments.
+
+| Portfolio area | Related completed coursework |
+|---|---|
+| GRC, audit readiness and risk | CYB 260 Legal and Human Factors of Cybersecurity; CYB 220 Network Security; CYB 200 Cybersecurity Foundations (transfer credit); CSCI 3200 Ethics in Computer Science (transfer credit) |
+| Host security and cloud IAM | IT 202 Computer Operating Systems; IT 212 Introduction to Computer Networks; CYB 210 Computer Networking; CYB 220 Network Security; CYB 230 Operating System Security; CYB 250 Cyber Defense; CYB 300 System and Communication Security; CYB 310 Network Defense |
+| Python compliance automation | IT 140 Introduction to Scripting; IT 145 Foundations in Application Development; DAD 220 Introduction to Structured Database Environments; CS 260 Data Structures and Algorithms (transfer credit) |
+
+**Upcoming (preregistered, not yet completed):** CYB 400 Security Assessment & Auditing and CYB 410 Security Risk Management (January–February 2027); CYB 240 Application Security and CYB 320 Incident Response and Investigation (March–April 2027).
+
 ## Additional reference material
 
 - [Reference library](reference-library/) — organized sample control mappings, policies, audit templates and historical project summaries.
